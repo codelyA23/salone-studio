@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 const APP_ROOT = __DIR__ . '/..';
-// This coursework runs through XAMPP Apache, not PHP's standalone server or CLI.
+// Use Apache for both the local XAMPP installation and the hosted container.
 if (PHP_SAPI !== 'apache2handler') {
     http_response_code(503);
     exit('Start Apache and MySQL in XAMPP, then open the Salone Studio group project in your browser.');
@@ -14,10 +14,14 @@ date_default_timezone_set('Africa/Freetown');
 set_exception_handler(function (Throwable $error): void {
     error_log((string)$error);
     http_response_code($error instanceof PDOException ? 503 : 500);
-    $message = $error instanceof PDOException
+    $production = getenv('STUDIO_ENV') === 'production';
+    $message = $production
+        ? 'The workspace is temporarily unavailable. Please try again shortly.'
+        : ($error instanceof PDOException
         ? 'Start MySQL in the XAMPP Control Panel and import database/schema.sql through phpMyAdmin. Then import database/community.sql. Account reads and writes require the MySQL server.'
-        : 'Please try again shortly. If the problem continues, check the server configuration.';
-    echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Workspace unavailable</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/theme.css?v=20261013r2"></head><body><main class="container error-page"><p class="eyebrow">XAMPP SERVICE CHECK</p><h1>We could not open your workspace.</h1><p>' . htmlspecialchars($message, ENT_QUOTES, 'UTF-8') . '</p><a class="button" href="index.php">Return home</a></main></body></html>';
+        : 'Please try again shortly. If the problem continues, check the server configuration.');
+    $label = $production ? 'SERVICE CHECK' : 'XAMPP SERVICE CHECK';
+    echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Workspace unavailable</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/theme.css?v=20261013r2"></head><body><main class="container error-page"><p class="eyebrow">' . $label . '</p><h1>We could not open your workspace.</h1><p>' . htmlspecialchars($message, ENT_QUOTES, 'UTF-8') . '</p><a class="button" href="index.php">Return home</a></main></body></html>';
 });
 
 ini_set('session.use_strict_mode', '1');

@@ -1,0 +1,92 @@
+{
+  "dashboard": {
+    "region": {
+      "height": 1675.71875,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 248.78125
+    },
+    "url": "http://127.0.0.1:8329/public/dashboard.php"
+  },
+  "profile": {
+    "region": {
+      "height": 806.1979370117188,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/profile.php"
+  },
+  "events": {
+    "region": {
+      "height": 387.65625,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/events.php"
+  },
+  "resources": {
+    "region": {
+      "height": 976.8333740234376,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/resources.php"
+  },
+  "community": {
+    "region": {
+      "height": 526.3125,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/community.php"
+  },
+  "mentorship": {
+    "region": {
+      "height": 751.7291870117188,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/mentorship.php"
+  },
+  "admin": {
+    "region": {
+      "height": 966.7916870117188,
+      "width": 944.6666870117188,
+      "x": 272,
+      "y": 174.03125
+    },
+    "url": "http://127.0.0.1:8329/public/admin.php"
+  },
+  "login": {
+    "region": {
+      "height": 549.7291870117188,
+      "width": 510,
+      "x": 672.3333740234375,
+      "y": 273.78125
+    },
+    "url": "http://127.0.0.1:8329/public/login.php?logged_out=1"
+  },
+  "signup": {
+    "region": {
+      "height": 807.6041870117188,
+      "width": 510,
+      "x": 672.3333740234375,
+      "y": 199.03125
+    },
+    "url": "http://127.0.0.1:8329/public/signup.php"
+  },
+  "home": {
+    "region": {
+      "height": 675.4791870117188,
+      "width": 1168.666748046875,
+      "x": 48,
+      "y": 134.03125
+    },
+    "url": "http://127.0.0.1:8329/public/index.php"
+  }
+}

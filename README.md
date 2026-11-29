@@ -2,6 +2,8 @@
 
 Salone Studio extends the Assignment 1 PHP learning portal inspired by Django Girls Freetown. The group version adds member profiles, workshops, a resource library, a discussion board, mentorship and an admin panel. The original sign-up, login, logout, four lessons and saved progress are part of the same site.
 
+[Open the live demonstration](https://salone-studio.vercel.app/) · [Project 2 report](docs/Project%202%20Report.pdf) · [A3 display sheets](docs/Project%202%20A3%20Display.pdf)
+
 ## Run with XAMPP
 
 1. Copy the contents of this folder into `C:\xampp\htdocs\salone-studio-group`, including the `.htaccess` files.
