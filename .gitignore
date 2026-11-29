@@ -1,0 +1,12 @@
+/storage/*
+!/storage/.gitkeep
+!/storage/.htaccess
+/config/database.local.php
+/tests/.runtime/
+/tmp/
+.env
+.env.*
+!.env.example
+/.vercel/
+.DS_Store
+Thumbs.db

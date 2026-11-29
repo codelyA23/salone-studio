@@ -1,0 +1,11 @@
+.git
+.vercel
+.env
+.env.*
+config/database.local.php
+storage/*
+!storage/.htaccess
+!storage/.gitkeep
+docs
+tests
+tmp
