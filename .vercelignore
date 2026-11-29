@@ -1,0 +1,11 @@
+.git
+docs
+tests
+tmp
+config/database.local.php
+.env
+.env.*
+!.env.example
+storage/*
+!storage/.htaccess
+!storage/.gitkeep
