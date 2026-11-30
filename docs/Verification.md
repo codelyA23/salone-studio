@@ -42,3 +42,19 @@ PASS Logged-out sessions cannot reopen the dashboard
 32 live workflow checks passed.
 
 These checks establish observed behaviour for the tested workflows. They are not user-study results, a load test, or a claim of full accessibility compliance.
+
+## Rehearsal preparation — 30 November 2026
+
+The approved presentation administrator and a separate ordinary learner were used to prepare explicitly labelled demonstration records on the hosted application. A future workshop has a learner reservation; a separate started workshop has sample attendance. A discussion has a reply, and a learner-to-mentor request remains pending for the demonstration.
+
+The following seven preparation checks passed:
+
+- Learner progress is saved.
+- The future workshop reservation appears.
+- The started workshop has recorded sample attendance.
+- The discussion reply appears.
+- The mentorship request remains pending.
+- The administrator report loads.
+- The engagement CSV exports.
+
+These are preparation checks, separate from the 29 November workflow suite. They do not establish that each group member rehearsed or completed their allocated review. Credentials are stored only in private local access files outside this repository. The demonstration records are sample data, not real event participation.

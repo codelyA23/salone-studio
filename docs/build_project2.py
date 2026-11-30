@@ -51,7 +51,7 @@ ROSTER = [
     ('Mohamed Sow', '905004376'),
     ('Emmanuel Samura', '905004388'),
     ('Abdulsallam A koroma', '905006488'),
-    ('Alie Timothy Kallon', '9005005621'),
+    ('Alie Timothy Kallon', '905004621'),
     ('Marion M Sillah', '905004728'),
 ]
 
@@ -242,9 +242,10 @@ def report():
             raise RuntimeError('Report page overflows by '+str(49-y))
         c.showPage()
 
-    y=start(1,'Salone Studio Project 2 Report')
-    y=text(c,'Full Organisation and Community Management Platform\nBSEM Semester 5 | Web Programming | 2026',x,y,width)
-    y=grid(c,['Group member','Student ID'],ROSTER,x,y,[width*.65,width*.35],12)
+    y=start(1,'Organisation and purpose')
+    y=text(c,'We developed Salone Studio as a learning and community platform inspired by Django Girls Freetown. The official Freetown page describes a beginner programming workshop held in October 2017 and its aim of bringing more women into technology (Django Girls, 2017). Our project applies that learning focus to a PHP community portal.',x,y,width)
+    y=text(c,'Assignment 1 provided registration, login, logout and a personal dashboard. For Project 2, we extended that foundation with member profiles, workshop bookings, a searchable resource library, discussions, mentorship and administration.',x,y,width)
+    y=text(c,'Our mission is to make early web development easier to follow and support. Our target users are beginner learners, particularly women interested in technology, together with mentors and administrators. The main services are guided lessons, participation tracking, shared learning resources and community support.',x,y,width)
     y=heading(c,'Contents',x,y,width)
     for label,page in [('Organisation and purpose',1),('Problem research and design',2),('System and implementation',3),('Interface and evaluation',4),('Final product and references',5)]:
         c.setFont('Tahoma',12)
@@ -253,11 +254,9 @@ def report():
         c.drawRightString(w-x,y-12,str(page))
         c.linkRect('', 'r'+str(page),(x,y-15,w-x,y+1),relative=0)
         y-=19
-    y=heading(c,'Organisation and purpose',x,y,width)
-    y=text(c,'We developed Salone Studio as a learning and community platform inspired by Django Girls Freetown. The official Freetown page describes a beginner programming workshop held in October 2017 and its aim of bringing more women into technology (Django Girls, 2017). Our project applies that learning focus to a PHP community portal.',x,y,width)
-    y=text(c,'Assignment 1 provided registration, login, logout and a personal dashboard. For Project 2, we extended that foundation with member profiles, workshop bookings, a searchable resource library, discussions, mentorship and administration.',x,y,width)
-    y=text(c,'Our mission is to make early web development easier to follow and support. Our target users are beginner learners, particularly women interested in technology, together with mentors and administrators. The main services are guided lessons, participation tracking, shared learning resources and community support.',x,y,width)
-    y=text(c,'The accompanying A3 display sheets provide the larger interface figures and diagrams referenced throughout this report.',x,y,width)
+    y=heading(c,'Group members',x,y,width)
+    y=grid(c,['Group member','Student ID'],ROSTER,x,y,[width*.65,width*.35],12)
+    y=text(c,'The five-page Project 2 A3 Portfolio is the submission body containing all six sections of the brief. This A4 report provides a separate reading copy. Both begin directly with project content.',x,y,width)
     end(y)
 
     y=start(2,'Problem research and design')

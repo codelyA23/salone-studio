@@ -2,7 +2,7 @@
 
 Salone Studio extends the Assignment 1 PHP learning portal inspired by Django Girls Freetown. The group version adds member profiles, workshops, a resource library, a discussion board, mentorship and an admin panel. The original sign-up, login, logout, four lessons and saved progress are part of the same site.
 
-[Open the live demonstration](https://salone-studio.vercel.app/) · [Project 2 report](docs/Project%202%20Report.pdf) · [A3 display sheets](docs/Project%202%20A3%20Display.pdf)
+[Open the live demonstration](https://salone-studio.vercel.app/) · [Five-page A3 submission portfolio](docs/Project%202%20A3%20Portfolio.pdf) · [System overview and rehearsal](docs/Salone%20Studio%20System%20Overview.pdf) · [Document guide](docs/README.md)
 
 ## Run with XAMPP
 
@@ -33,7 +33,7 @@ For a fresh classroom demo, sign up using the group site. To carry over existing
 
 The smoke suite exercises the original authentication and lesson workflows against Apache and MySQL. Run it against a local test installation.
 
-Salone Studio uses PHP-rendered HTML, local CSS and the inherited illustrations. The Project 2 report and A3 display are in docs/. The earlier assignment documents are retained in the local working folder. Logo attribution and project context are on the About page.
+Salone Studio uses PHP-rendered HTML, local CSS and the inherited illustrations. The current submission body is the five-page landscape A3 portfolio in docs/, covering all six brief sections without a cover page. The A4 report and four A3 display sheets are supplementary reading/display copies. The overview and editable responsibility record allocate presentation and review tasks; each member must record their actual completed work. Earlier assignment documents remain historical material. Logo attribution and project context are on the About page.
 
 ## Container deployment
 
